@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103e35">
+<title>Новые тарифы БФЛ и РДГ · ДоНуля</title>
+<style>
+:root{--ink:#143e35;--dark:#103e35;--soft:#eff5ef;--lime:#dcf496;--paper:#fbfcf9;--line:#cfdcd2;--muted:#48665d;--red:#a12826;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}a{color:inherit}button,input,select{font:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.04;letter-spacing:-.043em}h2{font-size:clamp(2rem,4vw,3.55rem)}h3{font-size:1.45rem}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d45a38;outline-offset:3px}.wrap{width:min(1152px,calc(100% - 64px));margin-inline:auto}
+.hero{background:var(--dark);color:white}.nav,.brand,nav,.hero-grid,.section-head,.fields,.rates-line,.terms,.offers,.quote-top{display:flex}.nav{justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #ffffff36;gap:14px}.brand{align-items:center;gap:10px;font-size:1.35rem;font-weight:800;letter-spacing:-.04em;text-decoration:none}.mark{width:24px;height:24px;fill:var(--lime)}nav{gap:26px}nav a{text-underline-offset:5px;text-decoration:none;font-size:.95rem}nav a:hover{text-decoration:underline}.hero-grid{align-items:center;justify-content:space-between;gap:40px;padding:60px 0 64px}.hero h1{font-size:clamp(3rem,6.6vw,5.75rem);letter-spacing:-.065em}.hero h1 span{display:block;color:var(--lime)}.hero p{margin:18px 0 24px;color:#deeae3;max-width:48ch;font-size:1.1rem}.cta{display:inline-block;background:var(--lime);padding:11px 20px;border-radius:32px;color:var(--dark);font-weight:700;text-decoration:none}.cta:hover{background:#eaffb2}
+.quote{background:var(--lime);color:var(--ink);width:32%;min-width:265px;padding:26px 28px;border-radius:18px}.quote-top{justify-content:space-between;gap:12px;align-items:center}.quote-top b{font-size:1.35rem}.quote-top span{font-size:.875rem}.quote strong{display:block;margin:23px 0 13px;font-size:clamp(2.4rem,4.4vw,4rem);line-height:1;letter-spacing:-.065em;white-space:nowrap}.quote small{display:block;padding-top:12px;border-top:1px solid #839b68;font-size:.95rem}
+main section{padding-top:56px}.section-head{justify-content:space-between;align-items:end;gap:28px;margin-bottom:22px}.section-head p{max-width:52ch;color:var(--muted)}.board{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white}.price-table{width:100%;border-spacing:0;text-align:right}.price-table th,.price-table td{padding:15px 20px}.price-table thead th{background:var(--dark);color:white;font-size:.92rem;font-weight:600;line-height:1.3}.price-table tr>:first-child{text-align:left}.price-table tbody th{font-weight:650}.price-table td{white-space:nowrap}.price-table tbody tr+tr>*{border-top:1px solid var(--line)}.price-table tbody tr:nth-child(even){background:var(--soft)}.note{color:var(--muted);font-size:.94rem;margin-top:12px}
+.calc{background:var(--soft);border:1px solid var(--line);border-radius:21px;padding:26px}.settings{display:grid;grid-template-columns:1fr 1.1fr 1.1fr;gap:22px}.field,fieldset{min-width:0}label.title,legend{display:block;font-weight:680;font-size:.95rem}input[type=number]{background:white;border:1px solid #849d90;color:var(--dark);padding:11px 12px;border-radius:8px;width:100%;margin-top:7px;min-height:48px}fieldset{margin:0;border:0;padding:0}.checks{margin-top:7px;display:grid;gap:4px}.checks label{display:flex;align-items:center;gap:8px;cursor:pointer}.checks input{width:18px;height:18px;accent-color:var(--dark)}.offers{gap:14px;margin-top:22px;align-items:stretch}.offer{flex:1;min-width:0;padding:23px;border:1px solid var(--line);background:white;border-radius:13px}.offer.vip{background:var(--dark);color:white;border-color:var(--dark)}.offer .money{font-weight:740;font-size:clamp(1.85rem,3.7vw,3rem);line-height:1.15;letter-spacing:-.055em;display:block;margin:15px 0 7px}.offer p{margin-top:6px}.vip p{color:#dbe9df}.vip .money{color:var(--lime)}.detail{font-size:.94rem;color:var(--muted)}.error{color:var(--red);font-weight:600;margin-top:10px}.error:empty{display:none}[aria-invalid=true]{border-color:var(--red)!important}
+.terms{gap:14px}.term{flex:1;border-top:3px solid #25715a;background:var(--soft);border-radius:0 0 12px 12px;padding:16px 21px}.term b{font-size:2rem;line-height:1;letter-spacing:-.05em}.term p{margin-top:12px}.example{margin:30px 0 0;padding:18px 22px;border-left:4px solid var(--dark);background:white}.example b{display:block;margin-bottom:4px}footer{margin-top:56px;border-top:1px solid var(--line);padding:18px 0 26px;color:var(--muted);font-size:.92rem}
+@media(max-width:850px){.hero-grid{gap:18px}.settings{grid-template-columns:1fr 1fr}.settings fieldset{grid-column:1/-1}.checks{display:flex;gap:18px;flex-wrap:wrap}.section-head{display:block}.section-head p{margin-top:12px}.price-table th,.price-table td{padding:12px 13px}}
+@media(max-width:620px){.wrap{width:calc(100% - 32px)}.nav{flex-wrap:wrap;padding:16px 0}nav{gap:13px}nav a{font-size:.89rem}.hero-grid{display:block;padding:32px 0}.hero h1{font-size:clamp(2.65rem,12vw,4.1rem)}.hero p{font-size:1rem;margin:14px 0 20px}.quote{width:100%;min-width:0;margin-top:26px;padding:17px 19px}.quote strong{font-size:2.55rem;margin:10px 0}.hero-grid h1 span{display:inline}.section-head{margin-bottom:14px}main section{padding-top:36px}.board{border:0;background:transparent}.price-table,.price-table tbody,.price-table tr,.price-table td,.price-table tbody th{display:block}.price-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.price-table tbody tr{background:white!important;border:1px solid var(--line);border-radius:12px;margin:9px 0;overflow:hidden}.price-table tbody th{font-size:1.02rem;background:var(--soft);padding:9px 13px}.price-table td{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:5px 13px}.price-table td:last-child{padding-bottom:10px}.price-table td::before{content:attr(data-label);color:var(--muted);font-size:.9rem;white-space:normal;text-align:left}.price-table tbody tr+tr>*{border-top:0}.settings{display:flex;flex-direction:column;gap:16px}.calc{padding:15px}.offers,.terms{flex-direction:column;gap:10px}.offer{padding:16px}.offer .money{margin:10px 0 3px}.term{display:flex;align-items:center;gap:18px;padding:15px}.term b{min-width:95px;font-size:1.55rem}.term p{margin:0}.section-head p,.note{font-size:.95rem}.example{margin-top:18px}footer{margin-top:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.nav nav,.cta{display:none}.wrap{width:100%}.hero-grid{padding:16px 0}.hero h1{font-size:2.8rem}.hero,.quote,.offer.vip{color:black;background:white}.hero h1 span,.hero p,.vip .money,.vip p{color:black}.term,.offer,.board{break-inside:avoid}main section{padding-top:20px}}
+</style>
+<style>
+.package-table{table-layout:fixed}
+.package-table th,.package-table td{vertical-align:middle}
+.package-table .debt-range{display:block}
+.package-table small{display:block;font-size:.89rem;font-weight:450;line-height:1.4;color:var(--muted);margin-top:4px}
+.package-table small data,.package-figures strong{white-space:nowrap}
+.package-figures strong{font-size:clamp(1.05rem,1.8vw,1.4rem);line-height:1.25;color:var(--dark)}
+.package-figures strong span{font-size:.89rem;font-weight:550}
+.package-figures small{white-space:normal}
+.fast-offer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin:0 0 16px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.fast-offer h3{font-size:1.28rem}.fast-offer p{margin-top:5px;color:var(--muted)}
+.fast-toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-weight:650}.fast-toggle input{width:18px;height:18px;accent-color:var(--dark)}
+.fast-offer [hidden]{display:none}.fast-status{margin:0 0 8px;color:var(--muted);font-size:.94rem}
+@media(min-width:621px) and (max-width:850px){.package-table th,.package-table td{padding:10px 8px}}
+@media(max-width:620px){
+  .package-table td{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:11px 13px;gap:8px}
+  .package-table tbody tr td+td{border-top:1px solid var(--line)}
+  .package-table td:before{font-weight:550;line-height:1.3}
+  .package-figures{text-align:right}
+  .package-table small{font-size:.875rem}
+}
+.vip-list{margin-top:20px}.vip-list summary{cursor:pointer;width:fit-content;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:4px 0}.vip-list .board{margin-top:12px}.vip-list summary:focus-visible{outline:3px solid #d45a38;outline-offset:3px}
+</style>
+</head>
+<body>
+<header class="hero" id="start"><div class="wrap">
+  <div class="nav"><a class="brand" href="#start" aria-label="ДоНуля, в начало"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 1h22v3H1zm2 5h18v2H3zm0 4h18v13h-4V13h-3v10h-4V13H7v10H3z"/></svg>ДоНуля</a><nav aria-label="Разделы страницы"><a href="#prices">Цены</a><a href="#calculator">Калькулятор</a><a href="#terms">Рассрочка</a></nav></div>
+  <div class="hero-grid"><div><h1>Новые тарифы <span>БФЛ и РДГ</span></h1><p>Выберите услуги по сумме долга клиента и сравните ежемесячный платёж с ценой при полной оплате.</p><a class="cta" href="#calculator">Рассчитать договор</a></div>
+  <aside class="quote" aria-label="Условия VIP"><div class="quote-top"><b>VIP</b><span>Полная оплата</span></div><strong>−30 000 ₽</strong><small>Скидка на весь договор при оплате одним платежом.</small></aside></div>
+</div></header>
+<main class="wrap">
+<section id="prices"><div class="section-head"><h2>Цены и рассрочка по сумме долга</h2><p>Долг берём из поля анкеты «Общий размер задолженности по всем кредитам». Условия одинаковы для БФЛ и РДГ.</p></div>
+<aside class="fast-offer" aria-labelledby="fast-title"><div><h3 id="fast-title">Быстрая подача от 30 000 ₽</h3><p>Первый взнос входит в цену договора. Подаём заявление в течение 7 дней после взноса.</p></div><label class="fast-toggle" id="fast-table-control" hidden><input type="checkbox" id="fast-table"> Учесть быструю подачу</label></aside>
+<p class="fast-status" id="table-basis" aria-live="polite">Платежи в таблице указаны без первого взноса.</p>
+<div class="board"><table class="price-table package-table" aria-label="Стоимость пакетов, сроки и ежемесячные платежи" aria-describedby="table-basis price-note">
+<thead><tr><th scope="col">Долг клиента</th><th scope="col">Только БФЛ или РДГ</th><th scope="col">С очисткой КИ или с сохраном</th><th scope="col">С очисткой КИ и с сохраном</th></tr></thead><tbody id="tier-data">
+<tr data-min="0"><th scope="row"><span class="debt-range">Менее 600 тыс. ₽</span><small>За каждую допуслугу +<data value="50000">50 000 ₽</data></small></th>
+  <td data-label="Только БФЛ или РДГ"><div class="package-figures"><strong>12 437 ₽<span>/мес.</span></strong><small>16 мес. · всего <data value="199000">199 000 ₽</data></small><small>Последний платёж 12 445 ₽</small></div></td>
+  <td data-label="С очисткой КИ или с сохраном"><div class="package-figures"><strong>13 105 ₽<span>/мес.</span></strong><small>19 мес. · всего <data value="249000">249 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ и с сохраном"><div class="package-figures"><strong>15 736 ₽<span>/мес.</span></strong><small>19 мес. · всего <data value="299000">299 000 ₽</data></small></div></td>
+</tr>
+<tr data-min="600000"><th scope="row"><span class="debt-range">От 600 тыс. до 1 млн ₽</span><small>За каждую допуслугу +<data value="70000">70 000 ₽</data></small></th>
+  <td data-label="Только БФЛ или РДГ"><div class="package-figures"><strong>13 750 ₽<span>/мес.</span></strong><small>16 мес. · всего <data value="220000">220 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ или с сохраном"><div class="package-figures"><strong>15 263 ₽<span>/мес.</span></strong><small>19 мес. · всего <data value="290000">290 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ и с сохраном"><div class="package-figures"><strong>15 000 ₽<span>/мес.</span></strong><small>24 мес. · всего <data value="360000">360 000 ₽</data></small></div></td>
+</tr>
+<tr data-min="1000000"><th scope="row"><span class="debt-range">От 1 млн до 1,5 млн ₽</span><small>За каждую допуслугу +<data value="100000">100 000 ₽</data></small></th>
+  <td data-label="Только БФЛ или РДГ"><div class="package-figures"><strong>13 157 ₽<span>/мес.</span></strong><small>19 мес. · всего <data value="250000">250 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ или с сохраном"><div class="package-figures"><strong>14 583 ₽<span>/мес.</span></strong><small>24 мес. · всего <data value="350000">350 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ и с сохраном"><div class="package-figures"><strong>18 750 ₽<span>/мес.</span></strong><small>24 мес. · всего <data value="450000">450 000 ₽</data></small></div></td>
+</tr>
+<tr data-min="1500000"><th scope="row"><span class="debt-range">От 1,5 млн ₽</span><small>За каждую допуслугу +<data value="130000">130 000 ₽</data></small></th>
+  <td data-label="Только БФЛ или РДГ"><div class="package-figures"><strong>14 210 ₽<span>/мес.</span></strong><small>19 мес. · всего <data value="270000">270 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ или с сохраном"><div class="package-figures"><strong>16 666 ₽<span>/мес.</span></strong><small>24 мес. · всего <data value="400000">400 000 ₽</data></small></div></td>
+  <td data-label="С очисткой КИ и с сохраном"><div class="package-figures"><strong>22 083 ₽<span>/мес.</span></strong><small>24 мес. · всего <data value="530000">530 000 ₽</data></small></div></td>
+</tr>
+</tbody></table></div>
+<p class="note" id="price-note">Каждая следующая ступень начинается с указанной суммы долга. Очистка КИ и сохран имущества стоят одинаково. Доплата за сохран взимается один раз за договор. Разница от округления входит в последний платёж.</p>
+<details class="vip-list" id="vip-list" hidden><summary>Посмотреть все цены VIP со скидкой 30 000 ₽</summary><div class="board"><table class="price-table" aria-label="VIP при полной оплате одним платежом"><thead><tr><th scope="col">Долг клиента</th><th scope="col">БФЛ или РДГ</th><th scope="col">С КИ или с сохраном</th><th scope="col">С КИ и с сохраном</th></tr></thead><tbody id="vip-rows"></tbody></table></div></details></section>
+<section id="calculator"><div class="section-head"><h2>Калькулятор договора</h2><p>Укажите долг и состав пакета. Можно сразу увидеть, как первый взнос меняет срок и платёж по рассрочке.</p></div>
+<div class="calc"><div class="settings">
+<div class="field"><label class="title" for="debt">Долг клиента, ₽</label><input id="debt" type="number" inputmode="numeric" min="0" step="1" value="900000" aria-describedby="errors"></div>
+<div class="field"><label class="title" for="advance">Первый взнос по рассрочке, ₽</label><input id="advance" type="number" inputmode="numeric" min="0" step="1" value="0" aria-describedby="errors"><label class="fast-toggle"><input type="checkbox" id="fast-calc"> Быстрая подача от 30 000 ₽</label></div>
+<fieldset><legend>Дополнительно к БФЛ или РДГ</legend><div class="checks"><label><input type="checkbox" id="ki" checked> Очистка КИ</label><label><input type="checkbox" id="save"> Сохран имущества</label></div></fieldset></div>
+<p id="errors" class="error" role="status"></p><noscript>Для интерактивного расчёта включите JavaScript. Ниже приведены правила рассрочки и пример.</noscript>
+<div class="offers" aria-live="polite" aria-atomic="true">
+<article class="offer"><h3>В рассрочку</h3><strong class="money" id="monthly">15 263 ₽/мес.</strong><p id="schedule">19 месяцев. Последний платёж 15 266 ₽.</p><p class="detail" id="balance">Цена договора 290 000 ₽. Остаток 290 000 ₽.</p></article>
+<article class="offer vip"><h3>VIP одним платежом</h3><strong class="money" id="vip-total">260 000 ₽</strong><p id="vip-detail">Цена пакета 290 000 ₽ со скидкой 30 000 ₽.</p></article></div></div></section>
+<section id="terms"><div class="section-head"><h2>Три срока рассрочки</h2><p>Вычтите первый взнос из цены договора и найдите срок по остатку. Рассрочка без процентов. Ориентир для ежемесячного платежа — 13 000 ₽.</p></div>
+<div class="terms"><div class="term"><b>16 мес.</b><p>От 195 000 до 246 999 ₽</p></div><div class="term"><b>19 мес.</b><p>От 247 000 до 311 999 ₽</p></div><div class="term"><b>24 мес.</b><p>От 312 000 ₽</p></div></div>
+<p class="note">При остатке от 195 000 до 207 999 ₽ платёж на 16 месяцев будет ниже 13 000 ₽. Для остатка меньше 195 000 ₽ подберите индивидуальный график. Обычный платёж округляется вниз до рубля, разница входит в последний платёж.</p>
+<div class="example"><b>Пример для долга 900 000 ₽ без первого взноса</b>БФЛ или РДГ стоит 220 000 ₽ — это 16 равных платежей по 13 750 ₽. С очисткой КИ цена составит 290 000 ₽ на 19 месяцев. Первые 18 платежей — по 15 263 ₽, последний — 15 266 ₽.</div>
+</section></main>
+<footer><div class="wrap">ДоНуля · Новые тарифы и условия оплаты</div></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const rub = value => new Intl.NumberFormat('ru-RU').format(value) + ' ₽';
+const vipDiscount = 30000;
+const minimumFastAdvance = 30000;
+let ordinaryAdvance = '0';
+const tiers = Array.from(byId('tier-data').rows, row => {
+  const extra = Number(row.cells[0].querySelector('data').value);
+  return {
+    label: row.querySelector('.debt-range').textContent,
+    minimum: Number(row.dataset.min),
+    base: Number(row.cells[1].querySelector('data').value),
+    ki: extra,
+    save: extra
+  };
+});
+for (const tier of tiers) {
+  const row = byId('vip-rows').insertRow();
+  const heading = document.createElement('th');
+  heading.scope = 'row';
+  heading.textContent = tier.label;
+  row.append(heading);
+  for (const [label, extras] of [['БФЛ или РДГ', 0], ['С КИ или с сохраном', tier.ki], ['С КИ и с сохраном', tier.ki + tier.save]]) {
+    const cell = row.insertCell();
+    cell.dataset.label = label;
+    cell.textContent = rub(tier.base + extras - vipDiscount);
+  }
+}
+byId('vip-list').hidden = false;
+function isAmount(value) { return Number.isSafeInteger(value) && value >= 0; }
+function standardPlan(balance) {
+  if (balance < 195000) return null;
+  const months = [24, 19].find(term => balance >= term * 13000) ?? 16;
+  const monthly = Math.floor(balance / months);
+  return { months, monthly, last: balance - monthly * (months - 1) };
+}
+function installment(balance) {
+  if (balance === 0) return ['0 ₽', 'Договор полностью покрыт первым взносом.'];
+  const plan = standardPlan(balance);
+  if (!plan) return ['Индивидуально', 'Остаток меньше 195 000 ₽. Для него нужен индивидуальный график.'];
+  const { months, monthly, last } = plan;
+  const word = months === 24 ? 'месяца' : 'месяцев';
+  const targetNote = monthly < 13000 ? ' Платёж ниже ориентира 13 000 ₽.' : '';
+  return [rub(monthly) + '/мес.', months + ' ' + word + '. Последний платёж ' + rub(last) + '.' + targetNote];
+}
+const quotes = Array.from(byId('tier-data').querySelectorAll('td'), cell => {
+  const ordinary = cell.querySelector('.package-figures');
+  const fast = document.createElement('div');
+  fast.className = 'package-figures';
+  fast.hidden = true;
+  const payment = document.createElement('strong');
+  const schedule = document.createElement('small');
+  const total = Number(ordinary.querySelector('data').value);
+  const price = document.createElement('small');
+  price.textContent = 'Цена договора ' + rub(total);
+  fast.append(payment, schedule, price);
+  cell.append(fast);
+  return { ordinary, fast, total, payment, schedule };
+});
+function updateTable(enabled, advance) {
+  const valid = isAmount(advance) && advance >= minimumFastAdvance;
+  const basis = byId('table-basis');
+  if (!enabled) basis.textContent = 'Платежи в таблице указаны без первого взноса.';
+  else {
+    const link = document.createElement('a');
+    link.href = '#advance';
+    link.textContent = 'Изменить взнос в калькуляторе';
+    basis.replaceChildren(valid ? 'Быстрая подача · первый взнос ' + rub(advance) + '. ' : 'Для быстрой подачи укажите взнос от 30 000 ₽. ', link);
+  }
+  for (const quote of quotes) {
+    quote.ordinary.hidden = enabled;
+    quote.fast.hidden = !enabled;
+    if (!enabled) continue;
+    if (!valid || advance > quote.total) {
+      quote.payment.textContent = '—';
+      quote.schedule.textContent = valid ? 'Взнос превышает цену договора' : 'Проверьте первый взнос';
+      continue;
+    }
+    const balance = quote.total - advance;
+    const plan = standardPlan(balance);
+    if (plan) {
+      quote.payment.textContent = rub(plan.monthly) + '/мес.';
+      quote.schedule.textContent = plan.months + ' мес. · остаток ' + rub(balance);
+    } else {
+      quote.payment.textContent = balance === 0 ? '0 ₽' : 'Индивидуально';
+      quote.schedule.textContent = balance === 0 ? 'Договор оплачен полностью' : 'Остаток ' + rub(balance);
+    }
+  }
+}
+function switchFiling(enabled) {
+  const advance = byId('advance');
+  if (enabled) {
+    ordinaryAdvance = advance.value;
+    if (!isAmount(advance.valueAsNumber) || advance.valueAsNumber < minimumFastAdvance) advance.value = minimumFastAdvance;
+  } else {
+    advance.value = ordinaryAdvance;
+  }
+  advance.min = enabled ? minimumFastAdvance : 0;
+  byId('fast-table').checked = byId('fast-calc').checked = enabled;
+}
+function recalculate() {
+  const debt = byId('debt').valueAsNumber;
+  const advance = byId('advance').valueAsNumber;
+  const validDebt = isAmount(debt);
+  const tier = validDebt ? tiers.filter(item => debt >= item.minimum).pop() : null;
+  const total = tier ? tier.base + (byId('ki').checked ? tier.ki : 0) + (byId('save').checked ? tier.save : 0) : null;
+  const fast = byId('fast-calc').checked;
+  const minimum = fast ? minimumFastAdvance : 0;
+  const validAdvance = isAmount(advance) && advance >= minimum && (total === null || advance <= total);
+  byId('debt').setAttribute('aria-invalid', String(!validDebt));
+  byId('advance').setAttribute('aria-invalid', String(!validAdvance));
+  byId('errors').textContent = !validDebt ? 'Введите сумму долга целым числом от 0 ₽.' : !validAdvance ? 'Введите первый взнос целым числом от ' + rub(minimum) + ' до ' + rub(total) + '.' : '';
+  byId('vip-total').textContent = tier ? rub(total - vipDiscount) : '—';
+  byId('vip-detail').textContent = tier ? 'Цена пакета ' + rub(total) + '. Скидка ' + rub(vipDiscount) + '.' : '';
+  const available = !!tier && validAdvance;
+  const [payment, schedule] = available ? installment(total - advance) : ['—', ''];
+  byId('monthly').textContent = payment;
+  byId('schedule').textContent = schedule;
+  byId('balance').textContent = available ? 'Цена договора ' + rub(total) + '. Остаток ' + rub(total - advance) + '.' : '';
+}
+function handleInput(event) {
+  const id = event.target.id;
+  if (id === 'fast-table' || id === 'fast-calc') switchFiling(event.target.checked);
+  if (id === 'fast-table' || id === 'fast-calc' || id === 'advance') updateTable(byId('fast-calc').checked, byId('advance').valueAsNumber);
+  recalculate();
+}
+byId('fast-table-control').hidden = false;
+byId('fast-table').addEventListener('input', handleInput);
+document.querySelector('.settings').addEventListener('input', handleInput);
+recalculate();
+</script>
+</body>
+</html>
